@@ -382,9 +382,9 @@ elif st.session_state.page == "Prediction":
 
             <div class="recommend">
 
-                ♻️ Dispose this waste in recycling bin.<br><br>
+                ♻️ Dispose this waste in recycling bin.
 
-                🌍 Recycling helps reduce pollution.<br>
+                🌍 Recycling helps reduce pollution.
 
                 💚 Thank you for supporting clean environment.
 
@@ -410,9 +410,9 @@ elif st.session_state.page == "Prediction":
 
             <div class="recommend">
 
-                🍃 Dispose in compost bin.<br><br>
+                🍃 Dispose in compost bin.
 
-                🌱 Organic recycling supports agriculture.<br>
+                🌱 Organic recycling supports agriculture.
 
                 💚 Keep supporting sustainability.
 
