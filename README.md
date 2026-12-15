@@ -1,2 +1,2 @@
 ## Live Demo
-[Open Smart Waste Classification App](https://smart-waste-classification-app-28gj3skpmrupocwg6vtctx.streamlit.app/)
+https://smart-waste-classification-app-hst9lhphcttflg3mzqmpqd.streamlit.app/
